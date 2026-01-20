@@ -1,0 +1,39 @@
+# Dependencias
+node_modules/
+jspm_packages/
+
+# Configuración y Variables de Entorno (¡MUY IMPORTANTE!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log
+
+# Build / Salida de compilación (si usas TypeScript o Babel)
+dist/
+build/
+out/
+
+# IDEs y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store (Mac)
+Thumbs.db (Windows)
+
+# Testing
+coverage/
+.nyc_output
+
+# Base de datos (Backups o archivos locales de MySQL)
+*.sql
+*.sqlite
+package-lock.json
